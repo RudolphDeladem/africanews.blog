@@ -21,3 +21,30 @@ The owner gives a topic; write the article and publish it without asking again.
 
 Style: plain English, short sentences, British spelling, no hype. Byline is
 "the africanews.blog tech desk".
+
+## Images (owner's standing instruction)
+
+Pictures must make people want to click and read. Use bright, photo-style images of
+people, ideally young Africans, building, learning or using the technology: students at
+a workbench, makers soldering, a team with a robot, a learner on a laptop or phone.
+
+- Do not use product UI screenshots, logos or flat promo graphics as article images.
+  (The owner called these "bogus".) A real screenshot is fine only inside a
+  how-to step where the reader needs to see the screen.
+- First choice for stories about a product: the product's own marketing art (illustrated
+  scenes, 3D renders) from its website, not its UI screenshots. Simscuit's are in
+  `assets/images/simscuit/` (bee workshop scenes, robot and project renders).
+- Otherwise, in order: AI generation with the Higgsfield tools (check `balance` first;
+  each image costs credits), then openly licensed photos from Openverse
+  (`api.openverse.org`, licence `commercial,modification`; anonymous use is
+  rate-limited, so space requests). Unsplash and Pexels block automated access.
+- Credit every stock photo in the caption: photographer, licence, source link.
+  Mark AI-generated people as illustrative, never as real users or customers.
+- Save as WebP or JPEG, max 1200px wide, under about 150 KB, with descriptive alt text.
+
+## Deploying
+
+The direct Netlify API upload in step 6 currently returns 401 (the saved token lacks
+access). Deploy with the Netlify connector instead: `deploy-site` with site id
+`3c096bdb-948a-4659-a53a-2d69119bcc67`, then run the `npx @netlify/mcp` command it
+returns from the repo root.

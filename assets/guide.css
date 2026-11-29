@@ -193,3 +193,33 @@
 @media (max-width: 480px) {
   .g-gallery { grid-template-columns: 1fr; }
 }
+
+/* Scene background behind the hero, and transparent 3D renders */
+.g-hero {
+  background:
+    linear-gradient(90deg, rgba(8,10,6,.94) 0%, rgba(8,10,6,.82) 45%, rgba(8,10,6,.35) 100%),
+    url(/assets/images/simscuit/scene-bee-lab.webp) center / cover no-repeat,
+    var(--g-night);
+}
+.g-hero h1 em { background: none; color: var(--g-lime); }
+.g-hero .standfirst { color: #e9f0d0; }
+.g-hero .meta { color: #c8cfb4; }
+.g-hero-img img.g-render { border: 0; box-shadow: none; transform: rotate(-4deg); filter: drop-shadow(0 30px 40px rgba(0,0,0,.6)); }
+.g-card-img img[src$="arduino-case-3d.webp"] { box-shadow: none; filter: drop-shadow(0 18px 24px rgba(0,0,0,.35)); }
+.g-card-img img { width: 100%; }
+.g-builds figure { background: linear-gradient(160deg, color-mix(in srgb, var(--c) 22%, var(--g-card)), var(--g-card)); }
+.g-builds img { object-fit: contain; object-position: center; padding: 10px 6px 0; background: transparent; }
+.g-hero { padding: 72px 0 84px; background:
+    linear-gradient(90deg, rgba(8,10,6,.95) 0%, rgba(8,10,6,.85) 40%, rgba(8,10,6,.25) 75%, rgba(8,10,6,.05) 100%),
+    url(/assets/images/simscuit/scene-bee-lab.webp) 70% center / cover no-repeat, var(--g-night); }
+.g-hero .wrap { grid-template-columns: minmax(0, 620px); }
+@media (max-width: 860px) {
+  .g-hero { padding: 36px 0 60px; background:
+    linear-gradient(180deg, rgba(8,10,6,.55) 0%, rgba(8,10,6,.92) 55%),
+    url(/assets/images/simscuit/scene-bee-lab.webp) 72% top / cover no-repeat, var(--g-night); }
+}
+@media (max-width: 860px) {
+  .g-hero { padding: 230px 0 60px; background:
+    linear-gradient(180deg, rgba(8,10,6,0) 0%, rgba(8,10,6,.15) 22%, rgba(8,10,6,.9) 42%, rgba(8,10,6,.97) 100%),
+    url(/assets/images/simscuit/scene-bee-lab.webp) 68% 0 / auto 330px no-repeat, var(--g-night); }
+}
