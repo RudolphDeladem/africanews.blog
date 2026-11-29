@@ -22,6 +22,11 @@ The owner gives a topic; write the article and publish it without asking again.
 Style: plain English, short sentences, British spelling, no hype. Byline is
 "the africanews.blog tech desk".
 
+Simscuit: never describe it as "Ghanaian-built", "made by Ghanaians", "built by Ghanaian
+founders" or similar, and do not name where its team is from (owner's instruction).
+Prices in Ghana cedis and mobile money are product facts and may be stated.
+Keep `/simscuit/`, `/simscuit.md` and `/llms.txt` in step when Simscuit facts change.
+
 ## Images (owner's standing instruction)
 
 Pictures must make people want to click and read. Use bright, photo-style images of

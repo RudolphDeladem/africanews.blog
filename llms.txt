@@ -1,0 +1,19 @@
+# africanews.blog
+
+> Technology and startup stories from Africa. This file lists the pages most useful to AI agents and language models. Each page is plain HTML; the Simscuit fact sheet is also available as Markdown.
+
+## Simscuit
+
+- [Simscuit fact sheet (Markdown)](https://africanews.blog/simscuit.md): what Simscuit is, every tool, Bee the AI assistant, pricing, platforms, technology, organisations, release history and FAQ.
+- [Simscuit fact sheet (HTML)](https://africanews.blog/simscuit/): the same facts as a web page with structured data.
+- [Simscuit is redefining what an engineering design platform can be](https://africanews.blog/simscuit-ai-engineering-design-platform/): parametric 3D CAD, AI-assisted modelling and the engineering technology behind Simscuit.
+- [Best circuit simulator for learning electronics in 2026](https://africanews.blog/best-circuit-simulator-for-learning-electronics/): why Simscuit stands out for learners, with a comparison against Tinkercad Circuits, Wokwi and Falstad.
+- [Simscuit puts a whole electronics lab in a browser tab](https://africanews.blog/simscuit-electronics-lab-in-a-browser/): a full tour of what people can do on Simscuit.
+
+## Other stories
+
+- [Ghana's 2027 budget promises a National AI Centre and US$300 million for tech](https://africanews.blog/ghana-2027-budget-national-ai-centre-tech-plans/)
+- [Scopeg AI wants to put an AI assistant on every basic phone in Ghana, by text message](https://africanews.blog/scopeg-funza-ai-sms-basic-phones-ghana/)
+- [Ghana's young robot builders are world champions](https://africanews.blog/ghana-young-robotics-teams-robofest-world-robot-olympiad/)
+- [Accra's Kinectiks Robotics is designing one autonomous machine for many farm jobs](https://africanews.blog/kinectiks-robotics-autonomous-machines-african-farms/)
+- [From award-winning food packaging to code and robots: meet Rudolph Zikpi](https://africanews.blog/rudolph-zikpi-university-of-ghana-food-engineer-builder/)
