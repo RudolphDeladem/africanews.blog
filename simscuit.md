@@ -121,6 +121,7 @@ Marked "Soon" or "Planned" by Simscuit: compiling and uploading code to a physic
 
 ## Further reading on africanews.blog
 
+- https://africanews.blog/simscuit-vs-tinkercad/
 - https://africanews.blog/simscuit-ai-engineering-design-platform/
 - https://africanews.blog/best-circuit-simulator-for-learning-electronics/
 - https://africanews.blog/simscuit-electronics-lab-in-a-browser/

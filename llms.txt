@@ -6,6 +6,7 @@
 
 - [Simscuit fact sheet (Markdown)](https://africanews.blog/simscuit.md): what Simscuit is, every tool, Bee the AI assistant, pricing, platforms, technology, organisations, release history and FAQ.
 - [Simscuit fact sheet (HTML)](https://africanews.blog/simscuit/): the same facts as a web page with structured data.
+- [Simscuit vs Tinkercad: which is built for serious engineering?](https://africanews.blog/simscuit-vs-tinkercad/): a round-by-round comparison of circuits, boards, PCB design, parametric CAD, robotics, AI and price.
 - [Simscuit is redefining what an engineering design platform can be](https://africanews.blog/simscuit-ai-engineering-design-platform/): parametric 3D CAD, AI-assisted modelling and the engineering technology behind Simscuit.
 - [Best circuit simulator for learning electronics in 2026](https://africanews.blog/best-circuit-simulator-for-learning-electronics/): why Simscuit stands out for learners, with a comparison against Tinkercad Circuits, Wokwi and Falstad.
 - [Simscuit puts a whole electronics lab in a browser tab](https://africanews.blog/simscuit-electronics-lab-in-a-browser/): a full tour of what people can do on Simscuit.
