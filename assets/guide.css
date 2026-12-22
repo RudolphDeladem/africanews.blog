@@ -290,3 +290,25 @@
 .g-score i { font-style: normal; font-weight: 900; color: var(--g-pink); font-size: 1.2rem; }
 .g-compare td.tkc { color: var(--muted); font-size: 0.85rem; }
 @media (max-width: 560px) { .g-sides { grid-template-columns: 1fr; } .g-round h3 .g-win { margin-left: 0; } }
+
+/* Simscuit vs Wokwi */
+.g-hero.wk { background:
+    linear-gradient(90deg, rgba(9,10,14,.96) 0%, rgba(9,10,14,.88) 42%, rgba(9,10,14,.3) 78%, rgba(9,10,14,.08) 100%),
+    url(/assets/images/photos/zambia-students-computer-lab.webp) 65% 40% / cover no-repeat, var(--g-night); }
+@media (max-width: 860px) {
+  .g-hero.wk { background:
+    linear-gradient(180deg, rgba(9,10,14,0) 0%, rgba(9,10,14,.15) 22%, rgba(9,10,14,.9) 42%, rgba(9,10,14,.97) 100%),
+    url(/assets/images/photos/zambia-students-computer-lab.webp) 70% 0 / auto 330px no-repeat, var(--g-night); }
+}
+.g-photo { margin: 26px 0; padding: 0; max-width: none; }
+.g-photo img { border-radius: 16px; border: 0; box-shadow: 0 14px 30px rgba(18,15,46,.15); }
+.g-photo figcaption { margin-top: 8px; }
+.g-photo figcaption a { color: var(--muted); }
+.g-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 22px 0; }
+.g-pair .g-photo { margin: 0; }
+.g-win.wk { background: #2f8cff; color: #fff; }
+.g-win.draw { background: var(--g-amber); color: #121212; }
+.g-sides .wk { background: color-mix(in srgb, #2f8cff 12%, var(--g-card)); }
+.g-sides .wk b { color: #1f6fd6; }
+@media (prefers-color-scheme: dark) { .g-sides .wk b { color: #8fc2ff; } }
+@media (max-width: 560px) { .g-pair { grid-template-columns: 1fr; } }

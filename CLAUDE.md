@@ -43,6 +43,10 @@ a workbench, makers soldering, a team with a robot, a learner on a laptop or pho
   each image costs credits), then openly licensed photos from Openverse
   (`api.openverse.org`, licence `commercial,modification`; anonymous use is
   rate-limited, so space requests). Unsplash and Pexels block automated access.
+- What worked (Dec 2026): Wikimedia Commons API `action=query&titles=File:...&prop=imageinfo`
+  with `extmetadata` for licence and author, then download the `thumburl` it returns
+  (thumb.wikimedia.org). Commons search, Openverse and Higgsfield (0 credits) were blocked or
+  empty. Openly licensed photos are saved in `assets/images/photos/`.
 - Credit every stock photo in the caption: photographer, licence, source link.
   Mark AI-generated people as illustrative, never as real users or customers.
 - Save as WebP or JPEG, max 1200px wide, under about 150 KB, with descriptive alt text.
