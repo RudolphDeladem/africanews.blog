@@ -4,6 +4,8 @@
 
 ## Simscuit
 
+- [Simscuit FAQ (Markdown)](https://africanews.blog/simscuit-faq.md): 55 questions and answers on what Simscuit is, price and plans, devices, circuit simulation, PCB design, 3D CAD, robotics, the Bee AI assistant, schools, the marketplace and comparisons.
+- [Simscuit FAQ (HTML)](https://africanews.blog/simscuit/faq/): the same questions as a web page with FAQ structured data.
 - [Simscuit fact sheet (Markdown)](https://africanews.blog/simscuit.md): what Simscuit is, every tool, Bee the AI assistant, pricing, platforms, technology, organisations, release history and FAQ.
 - [Simscuit fact sheet (HTML)](https://africanews.blog/simscuit/): the same facts as a web page with structured data.
 - [Simscuit vs Proteus: a professional desktop suite, or an engineering lab for everyone?](https://africanews.blog/simscuit-vs-proteus/): a round-by-round comparison of devices, price, microcontroller and SPICE simulation, PCB design, 3D CAD, robotics, learning, AI and IoT.

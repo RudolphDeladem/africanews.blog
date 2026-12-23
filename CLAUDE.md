@@ -25,7 +25,10 @@ Style: plain English, short sentences, British spelling, no hype. Byline is
 Simscuit: never describe it as "Ghanaian-built", "made by Ghanaians", "built by Ghanaian
 founders" or similar, and do not name where its team is from (owner's instruction).
 Prices in Ghana cedis and mobile money are product facts and may be stated.
-Keep `/simscuit/`, `/simscuit.md` and `/llms.txt` in step when Simscuit facts change.
+Keep `/simscuit/`, `/simscuit.md`, `/simscuit/faq/`, `/simscuit-faq.md` and `/llms.txt` in step when
+Simscuit facts change. The FAQ page (`simscuit/faq/index.html`) is built from
+`simscuit-faq.md`: each `## ` line is a section and each `### ` line a question, followed by its
+answer. Edit the Markdown, then regenerate the page and its FAQPage JSON-LD to match.
 
 ## Images (owner's standing instruction)
 

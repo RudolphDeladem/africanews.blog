@@ -12,6 +12,7 @@
 - Support: support@simscuit.com, https://simscuit.com/contact
 - Community app: https://hive.simscuit.com
 - Creator Programme: https://creators.simscuit.com
+- FAQ: https://africanews.blog/simscuit/faq/ (Markdown: https://africanews.blog/simscuit-faq.md)
 - Fact sheet last checked: 29 November 2026
 
 ## What Simscuit does
