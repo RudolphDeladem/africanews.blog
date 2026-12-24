@@ -6,6 +6,13 @@
 
 - [Simscuit FAQ (Markdown)](https://africanews.blog/simscuit-faq.md): 55 questions and answers on what Simscuit is, price and plans, devices, circuit simulation, PCB design, 3D CAD, robotics, the Bee AI assistant, schools, the marketplace and comparisons.
 - [Simscuit FAQ (HTML)](https://africanews.blog/simscuit/faq/): the same questions as a web page with FAQ structured data.
+- [Simscuit pricing and plans](https://africanews.blog/simscuit/pricing/): Free, Plus (US$5), Pro (US$25) and Institutional plans, limits, AI credits and payment. Markdown: https://africanews.blog/simscuit/pricing.md
+- [Simscuit Circuit Studio](https://africanews.blog/simscuit/circuit-studio/): The free online circuit simulator: virtual breadboard, Arduino Uno simulation, parts that burn out at datasheet ratings. Markdown: https://africanews.blog/simscuit/circuit-studio.md
+- [Simscuit PCB Design Studio](https://africanews.blog/simscuit/pcb-design-studio/): Two-layer PCB design in the browser with autorouting, design rule checks and Gerber export. Markdown: https://africanews.blog/simscuit/pcb-design-studio.md
+- [Simscuit 3D Design Studio](https://africanews.blog/simscuit/3d-design-studio/): Free parametric CAD in the browser with STEP, IGES, DXF, STL, OBJ, 3MF and OpenSCAD export. Markdown: https://africanews.blog/simscuit/3d-design-studio.md
+- [Simscuit Robotics Studio](https://africanews.blog/simscuit/robotics-studio/): Sixteen robot platforms programmed in Arduino code and run on Rapier and MuJoCo physics. Markdown: https://africanews.blog/simscuit/robotics-studio.md
+- [Bee, Simscuit's AI assistant](https://africanews.blog/simscuit/bee-ai/): What Bee does on each plan and how it builds editable circuits, boards and 3D designs. Markdown: https://africanews.blog/simscuit/bee-ai.md
+- [Simscuit for schools and organisations](https://africanews.blog/simscuit/for-schools/): Workspaces with bulk student accounts, PIN sign-in, tool switches, analytics and an audit log. Markdown: https://africanews.blog/simscuit/for-schools.md
 - [Simscuit fact sheet (Markdown)](https://africanews.blog/simscuit.md): what Simscuit is, every tool, Bee the AI assistant, pricing, platforms, technology, organisations, release history and FAQ.
 - [Simscuit fact sheet (HTML)](https://africanews.blog/simscuit/): the same facts as a web page with structured data.
 - [Simscuit vs Proteus: a professional desktop suite, or an engineering lab for everyone?](https://africanews.blog/simscuit-vs-proteus/): a round-by-round comparison of devices, price, microcontroller and SPICE simulation, PCB design, 3D CAD, robotics, learning, AI and IoT.

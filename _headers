@@ -6,3 +6,6 @@
 /simscuit-faq.md
   Content-Type: text/markdown; charset=utf-8
   X-Robots-Tag: index, follow
+/simscuit/*.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: index, follow

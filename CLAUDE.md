@@ -29,6 +29,9 @@ Keep `/simscuit/`, `/simscuit.md`, `/simscuit/faq/`, `/simscuit-faq.md` and `/ll
 Simscuit facts change. The FAQ page (`simscuit/faq/index.html`) is built from
 `simscuit-faq.md`: each `## ` line is a section and each `### ` line a question, followed by its
 answer. Edit the Markdown, then regenerate the page and its FAQPage JSON-LD to match.
+Topic pages (`/simscuit/pricing/`, `circuit-studio/`, `pcb-design-studio/`, `3d-design-studio/`,
+`robotics-studio/`, `bee-ai/`, `for-schools/`) are built from `simscuit/<slug>.md` by
+`python3 tools/build_simscuit_pages.py` (needs `pip install markdown`). Edit the Markdown, rerun.
 
 ## Images (owner's standing instruction)
 
